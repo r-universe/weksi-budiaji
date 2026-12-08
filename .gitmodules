@@ -8,3 +8,6 @@
 [submodule "kmed"]
 	path = kmed
 	url = https://github.com/cran/kmed
+[submodule "sustainas"]
+	path = sustainas
+	url = https://github.com/weksi-budiaji/sustainas
